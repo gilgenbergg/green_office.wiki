@@ -64,5 +64,5 @@
 * Карточка растения в базе системы 
 
 Ниже приведена BPMN для бизнес-процесса №2:
-
+!https://github.com/gilgenbergg/green_office/blob/master/wiki/bp2.png(BPMN 2)!
 
